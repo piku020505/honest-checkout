@@ -3,6 +3,7 @@
 ![The menu and cart in the mock delivery app](images/screenshot.png)
 
 **Take part:** https://honest-checkout-delta.vercel.app
+
 **Plan and live count:** https://honest-checkout-delta.vercel.app/plan
 
 If a delivery app shows its charges on the menu, does it lose orders? I couldn't find a public Indian test that answers it, so I built Elevenish, a mock late-night delivery app, to run one.
