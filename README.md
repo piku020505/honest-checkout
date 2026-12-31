@@ -1,6 +1,6 @@
 # The price of an honest checkout
 
-[![Bhookh lagi hai? It's 11 pm. Order something.](images/cover.jpg)](https://honest-checkout-delta.vercel.app)
+[![Bhookh lagi hai? It's 11 pm. Order something.](images/cover-2026.jpg)](https://honest-checkout-delta.vercel.app)
 
 ![The menu and cart in the mock delivery app](images/screenshot.png)
 
