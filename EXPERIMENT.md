@@ -2,6 +2,8 @@
 
 Written 27 December 2026. Later the same day I rebuilt the app with a full menu, changed the charges from ₹52 to ₹48 and added a ₹99 minimum order. Visits to the first version are not counted.
 
+On 31 December 2026 I rebuilt the app again so it works like a real delivery app: 41 dishes, search, item options, payment choice and order tracking. The charges, the ₹99 minimum and the difference between the groups stayed the same. The 2 starts and 1 finish from before that date are not counted.
+
 **Question.** Does showing charges on the menu cost orders, and what does it do for clarity?
 
 **Groups.** Late fees or upfront fees, 50/50, set by a random ID. Same menu, same ₹48 of charges, same ₹99 minimum, same bill, same way out.

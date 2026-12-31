@@ -1,0 +1,50 @@
+// The menu. Prices are in rupees. d: 'v' vegetarian, 'n' egg or meat. x: names of the add-on sets in ADDONS.
+export const SECTIONS = [['rice', 'Noodles, rice and pasta', 'noodles'], ['rolls', 'Rolls and parathas', 'paratha'], ['burgers', 'Burgers and pizza', 'vegburger'], ['snacks', 'Fried and grilled', 'fries'], ['drinks', 'Drinks', 'coffee'], ['sweet', 'Sweet', 'donuts']];
+const M = (id, s, name, size, price, d, about, has, x = [], spice = false) => ({ id, s, name, size, price, d, about, has, x, spice });
+export const MENU = [
+  M('noodles', 'rice', 'Veg hakka noodles', '1 plate, 300 g', 89, 'v', 'Thin noodles tossed on a hot wok with carrot, cabbage and bean sprouts.', 'wheat, soy', ['veg', 'egg'], true),
+  M('friedrice', 'rice', 'Egg fried rice', '1 plate, 320 g', 99, 'n', 'Rice fried with egg, peas and carrot. Light on the soy.', 'egg, soy', ['veg', 'egg'], true),
+  M('schezwan', 'rice', 'Schezwan fried rice', '1 plate, 320 g', 109, 'v', 'Fried rice in a red chilli and garlic sauce with courgette and carrot.', 'soy', ['veg', 'egg'], true),
+  M('pulao', 'rice', 'Peas pulao', '1 bowl, 280 g', 89, 'v', 'Rice cooked with green peas, turmeric and whole spices.', 'no listed allergens', ['veg'], true),
+  M('penne', 'rice', 'Pink sauce penne', '1 bowl, 300 g', 129, 'v', 'Penne in tomato and cream, finished with black pepper.', 'wheat, milk', ['cheese', 'veg']),
+  M('macaroni', 'rice', 'Mac and cheese', '1 bowl, 280 g', 119, 'v', 'Elbow pasta in a thick cheddar sauce.', 'wheat, milk', ['cheese']),
+  M('paratha', 'rolls', 'Aloo paratha', '2 pieces', 59, 'v', 'Two flatbreads stuffed with spiced potato, cooked on the tawa. Comes with curd.', 'wheat, milk', ['butter'], true),
+  M('quesadilla', 'rolls', 'Paneer quesadilla', '1 piece, cut in half', 119, 'v', 'Paneer, spring onion and melted cheese pressed in a toasted tortilla.', 'wheat, milk', ['cheese'], true),
+  M('vegwrap', 'rolls', 'Carrot and hummus wrap', '1 wrap, cut in half', 99, 'v', 'Shredded carrot, cabbage and hummus in a spinach tortilla.', 'wheat, sesame', ['cheese']),
+  M('chickenroll', 'rolls', 'Chicken roll with fries', '1 roll', 129, 'n', 'Grilled chicken, onion and mint mayo in a soft wrap, with a few fries.', 'wheat, egg', ['cheese', 'egg'], true),
+  M('vegburger', 'burgers', 'Garden veg burger', '1 burger', 99, 'v', 'Veg patty, tomato, lettuce and cheese in a toasted sesame bun.', 'wheat, milk, sesame', ['cheese'], true),
+  M('sandwich', 'burgers', 'Veg toast sandwich', '2 pieces', 75, 'v', 'Tomato, cucumber and green chutney in brown bread, toasted.', 'wheat, milk', ['cheese']),
+  M('pizza', 'burgers', 'Tomato and herb pizza', '4 slices', 149, 'v', 'Pan pizza with sliced tomato, mozzarella and dried herbs.', 'wheat, milk', ['cheese', 'veg']),
+  M('fries', 'snacks', 'Salted fries', 'Regular, 120 g', 69, 'v', 'Thick-cut potato fries with salt.', 'no listed allergens', ['peri', 'dip']),
+  M('momos', 'snacks', 'Steamed veg momos', '6 pieces', 79, 'v', 'Cabbage, carrot and paneer dumplings with red chutney.', 'wheat, milk, soy', ['chutney']),
+  M('friedmomos', 'snacks', 'Chilli momos', '6 pieces', 99, 'v', 'Veg momos tossed in a soy and chilli glaze with spring onion.', 'wheat, soy', ['chutney'], true),
+  M('springroll', 'snacks', 'Veg spring rolls', '6 pieces', 89, 'v', 'Crisp rolls filled with cabbage and glass noodles. Sweet chilli dip on the side.', 'wheat, soy', ['dip']),
+  M('pakora', 'snacks', 'Mixed pakora', '8 pieces', 69, 'v', 'Onion, potato and cauliflower fried in gram flour batter.', 'gram', ['chutney'], true),
+  M('tikki', 'snacks', 'Aloo tikki', '4 pieces', 59, 'v', 'Pan-fried potato patties with green chutney.', 'no listed allergens', ['chutney'], true),
+  M('onionrings', 'snacks', 'Onion rings', '6 pieces', 79, 'v', 'Battered onion rings, fried to order.', 'wheat', ['peri', 'dip']),
+  M('corn', 'snacks', 'Grilled corn', '2 cobs', 45, 'v', 'Charred on the grill with lime, salt and chilli.', 'no listed allergens', ['butter']),
+  M('popcorn', 'snacks', 'Salted popcorn', '1 bowl', 45, 'v', 'Popped when you order.', 'no listed allergens', ['butter', 'peri']),
+  M('chicken', 'snacks', 'Crispy fried chicken', '4 pieces', 149, 'n', 'Buttermilk chicken with a craggy crust and honey mustard.', 'wheat, milk, mustard', ['peri', 'dip'], true),
+  M('wings', 'snacks', 'Sticky chicken wings', '6 pieces', 159, 'n', 'Wings in a sweet soy and garlic glaze.', 'soy, sesame', ['dip'], true),
+  M('chai', 'drinks', 'Masala chai', '150 ml', 25, 'v', 'Milk tea with ginger and cardamom.', 'milk', ['sugar']),
+  M('coffee', 'drinks', 'Iced coffee', '250 ml', 69, 'v', 'Espresso, cold milk and ice.', 'milk', ['sugar']),
+  M('hotchoc', 'drinks', 'Hot chocolate', '200 ml', 59, 'v', 'Cocoa and whole milk, not too sweet.', 'milk', []),
+  M('lassi', 'drinks', 'Strawberry lassi', '250 ml', 59, 'v', 'Thick curd blended with strawberry, topped with crushed nuts.', 'milk, nuts', ['sugar']),
+  M('mango', 'drinks', 'Mango juice', '250 ml', 59, 'v', 'Mango pulp and water, served cold.', 'no listed allergens', []),
+  M('lime', 'drinks', 'Fresh lime soda', '300 ml', 39, 'v', 'Lime, soda and a little sugar. Ask for it salted in the note.', 'no listed allergens', ['sugar']),
+  M('icedtea', 'drinks', 'Lemon iced tea', '300 ml', 49, 'v', 'Black tea brewed strong and poured over ice with lemon.', 'no listed allergens', ['sugar']),
+  M('chocshake', 'drinks', 'Chocolate shake', '300 ml', 89, 'v', 'Chocolate ice cream and milk, blended.', 'milk', []),
+  M('brownie', 'sweet', 'Walnut brownie', '1 piece', 65, 'v', 'Dark, dense and full of nuts.', 'wheat, milk, nuts', ['scoop']),
+  M('cookie', 'sweet', 'Choc chip cookie', '1 large', 35, 'v', 'Soft in the middle with big pieces of chocolate.', 'wheat, milk', []),
+  M('donuts', 'sweet', 'Frosted doughnut', '1 piece', 55, 'v', 'Pink glaze and chocolate pearls.', 'wheat, milk', []),
+  M('toast', 'sweet', 'Banana French toast', '1 stack', 85, 'n', 'Egg-dipped bread layered with banana and chocolate spread.', 'wheat, egg, milk', ['scoop']),
+  M('waffle', 'sweet', 'Strawberry cream waffle', '1 piece', 109, 'n', 'Warm waffle with strawberries and whipped cream.', 'wheat, egg, milk', ['scoop']),
+  M('gulabjamun', 'sweet', 'Gulab jamun', '2 pieces', 49, 'v', 'Fried milk dumplings in warm cardamom syrup.', 'milk, wheat', ['scoop']),
+  M('icecream', 'sweet', 'Vanilla ice cream', '1 scoop', 49, 'v', 'Plain vanilla.', 'milk', ['scoop']),
+  M('choccake', 'sweet', 'Chocolate cake', '1 slice', 79, 'n', 'Two layers of cocoa sponge with chocolate frosting.', 'wheat, egg, milk', ['scoop']),
+  M('cheesecake', 'sweet', 'Raspberry cheesecake', '1 slice', 119, 'v', 'Baked cheesecake with fresh raspberries and cream.', 'wheat, milk', []),
+];
+export const ADDONS = { veg: ['Extra vegetables', 20], egg: ['Fried egg', 20], cheese: ['Extra cheese', 20], butter: ['Extra butter', 10], peri: ['Peri peri mix', 10], dip: ['Cheese dip', 20], chutney: ['Extra chutney', 10], sugar: ['No sugar', 0], scoop: ['Vanilla scoop', 30] };
+export const RAILS = [['Under ₹60', i => i.price < 60 && i.s !== 'drinks'], ['Something hot', i => ['chai', 'hotchoc', 'noodles', 'macaroni', 'penne', 'friedmomos'].includes(i.id)]];
+export const PAIRS = ['chai', 'lime', 'fries', 'cookie', 'coffee', 'brownie', 'gulabjamun'];
+export const PLACES = [['Hostel Block C', 'Room 214, second floor'], ['Library gate', 'By the cycle stand'], ['Main gate', 'Security desk']];
