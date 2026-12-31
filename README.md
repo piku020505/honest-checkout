@@ -1,6 +1,6 @@
 # The price of an honest checkout
 
-[![An empty steel tiffin stacked off balance on bricks against a dark green wall](images/cover-still.jpg)](https://honest-checkout-delta.vercel.app)
+[![Two french fries stand as the 11 in 11ish, beside a burger, noodles and chai](images/cover-2027.jpg)](https://honest-checkout-delta.vercel.app)
 
 ![Home, item page, cart and order tracking in the mock delivery app](images/screenshot.png)
 
